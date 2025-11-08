@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="256px" height="256px" viewBox="0 0 256 256" version="1.1" xmlns="http://www.w3.org/2000/svg">
+    <g>
+        <circle fill="#EB001B" cx="98" cy="128" r="50"/>
+        <circle fill="#F79E1B" cx="158" cy="128" r="50"/>
+        <path fill="#FF5F00" d="M128,88c11,11,11,39,0,50c-11-11-11-39,0-50z"/>
+    </g>
+</svg>
